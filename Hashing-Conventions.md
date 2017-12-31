@@ -10,4 +10,10 @@ password_hash = argon2.using(time_cost=160, memory_cost=10240, parallelism=8).ha
 ```
 
 ## General Purpose Hashing
-All other data will be hashed with SHA-512.
+All other data will be hashed with SHA-512. Please use the following code to create and verify a hash.
+
+```Python
+from passlib.hash import sha512_crypt
+digest = sha512_crypt.hash(data)
+sha512_crypt.verify(data, digest)
+```
