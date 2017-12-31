@@ -2,7 +2,7 @@
 Two forms of hashing will be used throughout this project. The two hashing scenarios are password hashing and general purpose hashing.
 
 ## Password Hashing
-All passwords will be hashed with the `argon2` algorithm. (Argon2)[https://password-hashing.net/#argon2] was the winner of the 2015 Pasword Hashing Competition. Please use the settings in the following example.
+All passwords will be hashed with the `argon2` algorithm. [Argon2](https://password-hashing.net/#argon2) was the winner of the 2015 Pasword Hashing Competition. Please use the settings in the following example.
 
 ```Python
 from passlib.hash import argon2
